@@ -1,0 +1,15 @@
+# AWS VPC and EC2 Task
+
+## Services Used
+- AWS VPC
+- AWS EC2
+
+## Task Completed
+- Created custom VPC
+- Created Internet Gateway
+- Created Public and Private Subnets
+- Configured Route Table
+- Launched Linux EC2 instance in Public Subnet
+
+## Screenshots
+Available in screenshots folder.
